@@ -40,6 +40,7 @@ The raw CSV file is not included in this repository because it is too large for 
 - Developer roles had a noticeable impact on salary differences.
 
 ## Repository Structure
+```text
 job-market-analytics-dashboard/
 ├── powerbi/
 ├── python/
@@ -48,6 +49,7 @@ job-market-analytics-dashboard/
 ├── README.md
 ├── requirements.txt
 └── .gitignore
+```
 
 ## Project Setup
 The dataset was cleaned using Python and Pandas, imported into SQL Server for querying, and visualized in Power BI.
